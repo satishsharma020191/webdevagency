@@ -772,30 +772,20 @@ https://templatemo.com/tm-593-personal-shape
             overflow: hidden;
             background-size: cover;
             background-position: center;
+            background-repeat: no-repeat;
         }
 
-        .portfolio-item:nth-child(1) .portfolio-image {
-            background-image: url('images/working-business-women.jpg');
+        /* Website Screenshot Background Images - Using screenshot services */
+        .portfolio-meetuniversity {
+            background-image: url('https://api.pagepeeker.com/v2/thumbs.php?size=x&url=https://meetuniversity.com');
         }
 
-        .portfolio-item:nth-child(2) .portfolio-image {
-            background-image: url('images/computer-desk-stickers.jpg');
+        .portfolio-focusonlinetuition {
+            background-image: url('https://api.pagepeeker.com/v2/thumbs.php?size=x&url=https://www.focusonlinetuition.in');
         }
 
-        .portfolio-item:nth-child(3) .portfolio-image {
-            background-image: url('images/curved-display-pinky-girl.jpg');
-        }
-
-        .portfolio-item:nth-child(4) .portfolio-image {
-            background-image: url('images/dashboard-interfaces-transparent-displays.jpg');
-        }
-
-        .portfolio-item:nth-child(5) .portfolio-image {
-            background-image: url('images/marketing-strategy-women.jpg');
-        }
-
-        .portfolio-item:nth-child(6) .portfolio-image {
-            background-image: url('images/portfolio-website-girl.jpg');
+        .portfolio-jmdresidency {
+            background-image: url('https://api.pagepeeker.com/v2/thumbs.php?size=x&url=https://jmdresidency.com');
         }
 
         .portfolio-image::before {
