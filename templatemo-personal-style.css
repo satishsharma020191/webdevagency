@@ -992,6 +992,7 @@ https://templatemo.com/tm-593-personal-shape
         }
 
         .pricing-btn {
+            display: block;
             width: 100%;
             padding: 1rem 2rem;
             background: var(--gradient-primary);
@@ -1004,11 +1005,14 @@ https://templatemo.com/tm-593-personal-shape
             transition: all 0.3s ease;
             margin-bottom: 1rem;
             letter-spacing: 0.5px;
+            text-align: center;
+            text-decoration: none;
         }
 
         .pricing-btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+            color: var(--text-light);
         }
 
         .pricing-note {
